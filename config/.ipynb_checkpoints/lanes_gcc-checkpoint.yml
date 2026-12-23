@@ -1,0 +1,27 @@
+seed: 42
+horizon_days: 90
+lanes:
+  uae_spokes:
+    count: 28
+    origin: DXB
+    destinations: [AUH, SHJ, ALA, RKT, JAF]
+  gcc_cross_border:
+    count: 32
+    origin: DXB
+    destinations: [RUH, JED, DMM, KWI, MCT, DOH, BAH]
+chronic_short_lanes: 4
+fault_rate_target: 0.03
+change_requests_target: 20000
+
+sla_minutes:
+  P1: 30
+  P2: 60
+  P3: 120
+
+validation:
+  dedup_window_minutes: 30
+  sudden_jump_pct_threshold: 0.75
+  auto_approve_p3_max_delta_pct: 0.15
+  manual_review_minutes: 4
+  auto_approve_minutes: 0.5
+  
